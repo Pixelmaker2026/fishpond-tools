@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "fishpond-web-reader": {
+      "url": "https://mcp.apify.com/?tools=agent-ready/url-to-markdown",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
