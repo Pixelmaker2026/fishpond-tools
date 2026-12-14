@@ -88,9 +88,26 @@ The agent calls the tool and gets back one row per URL:
 - Reads the HTML the server sends; pages that only render with JavaScript come back with a clear error (and aren't charged).
 - Converts the pages you list; it doesn't crawl whole sites.
 
+## Also from Fishpond: Company Intel (MCP server)
+
+Company research for agents in one connector: a structured company profile from any website, plus every open job from the company's Greenhouse, Lever or Ashby careers page.
+
+```
+https://mcp.apify.com/?tools=agent-ready/website-company-profile,agent-ready/company-jobs
+```
+
+Same setup as above (header `Authorization: Bearer <your Apify token>`). Listed in the official MCP Registry as `io.github.Pixelmaker2026/fishpond-company-intel`.
+
+| Tool | What you get | Price |
+|---|---|---|
+| [Website to Company Profile](https://apify.com/agent-ready/website-company-profile) | Name, description, logo, founding year, location, company phone and role emails, social links, tech stack | $3 per 1,000 profiles |
+| [Company Jobs API](https://apify.com/agent-ready/company-jobs) | Every open job: title, team, location, remote, salary when published, posting date, apply link | $1 per 1,000 jobs |
+
+Failed sites and companies are free. Company data only; no personal data.
+
 ## About
 
 Built by **Fishpond**, small, reliable data tools for AI builders, made in Hawai‘i.
-[X @fishpondtools](https://x.com/fishpondtools) · [Blog](https://fishpond.hashnode.dev) · [DEV](https://dev.to/fishpondtools) · fishpond@kenelkins.com
+[X @fishpondtools](https://x.com/fishpondtools) · [Blog](https://fishpond.hashnode.dev) · [DEV](https://dev.to/fishpondtools) · fishpond@fishpondtools.com
 
 Found a page that converts badly? [Open an issue](../../issues) with the URL.
