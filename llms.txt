@@ -13,8 +13,9 @@
 
 > Company research for AI agents: a company profile from its website plus every open job from its Greenhouse, Lever or Ashby careers page. Failed lookups are free. Company data only.
 
-- MCP server: https://mcp.apify.com/?tools=agent-ready/website-company-profile,agent-ready/company-jobs (header: Authorization: Bearer <Apify token>)
+- MCP server: https://mcp.apify.com/?tools=agent-ready/website-company-profile,agent-ready/company-jobs,agent-ready/website-contact-details (header: Authorization: Bearer <Apify token>)
 - MCP Registry name: io.github.Pixelmaker2026/fishpond-company-intel
 - Apify Actor: agent-ready/website-company-profile (https://apify.com/agent-ready/website-company-profile), $0.003 per profile
 - Apify Actor: agent-ready/company-jobs (https://apify.com/agent-ready/company-jobs), $0.001 per job
+- Apify Actor: agent-ready/website-contact-details (https://apify.com/agent-ready/website-contact-details), $0.001 per site with contacts
 - Contact: fishpond@fishpondtools.com

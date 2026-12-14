@@ -92,10 +92,10 @@ The agent calls the tool and gets back one row per URL:
 
 ## Also from Fishpond: Company Intel (MCP server)
 
-Company research for agents in one connector: a structured company profile from any website, plus every open job from the company's Greenhouse, Lever or Ashby careers page.
+Company research for agents in one connector: a structured company profile from any website, every open job from its Greenhouse, Lever or Ashby careers page, and its public company contacts.
 
 ```
-https://mcp.apify.com/?tools=agent-ready/website-company-profile,agent-ready/company-jobs
+https://mcp.apify.com/?tools=agent-ready/website-company-profile,agent-ready/company-jobs,agent-ready/website-contact-details
 ```
 
 Same setup as above (header `Authorization: Bearer <your Apify token>`). Listed in the official MCP Registry as `io.github.Pixelmaker2026/fishpond-company-intel`.
@@ -104,6 +104,7 @@ Same setup as above (header `Authorization: Bearer <your Apify token>`). Listed 
 |---|---|---|
 | [Website to Company Profile](https://apify.com/agent-ready/website-company-profile) | Name, description, logo, founding year, location, company phone and role emails, social links, tech stack | $3 per 1,000 profiles |
 | [Company Jobs API](https://apify.com/agent-ready/company-jobs) | Every open job: title, team, location, remote, salary when published, posting date, apply link | $1 per 1,000 jobs |
+| [Contact Details from Websites](https://apify.com/agent-ready/website-contact-details) | Company role emails with a mail-server check, phones in international format, social links, contact page and form | $1 per 1,000 sites with contacts |
 
 Failed sites and companies are free. Company data only; no personal data.
 
