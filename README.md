@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/fishpond-header.png" alt="Fishpond: clean data tools for AI agents" width="100%"></p>
+
 # Fishpond Web Reader: give your AI agent a clean, cheap web reader
 
 Web pages in, clean LLM-ready Markdown out. Your agent gets the article text, title, author, date and a token estimate, without menus, cookie banners or footers.
