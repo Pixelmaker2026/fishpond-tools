@@ -111,6 +111,6 @@ Failed sites and companies are free. Company data only; no personal data.
 ## About
 
 Built by **Fishpond**, small, reliable data tools for AI builders, made in Hawai‘i.
-[X @fishpondtools](https://x.com/fishpondtools) · [Blog](https://fishpond.hashnode.dev) · [DEV](https://dev.to/fishpondtools) · fishpond@fishpondtools.com
+[fishpondtools.com](https://fishpondtools.com) · [X @fishpondtools](https://x.com/fishpondtools) · [Blog](https://fishpond.hashnode.dev) · [DEV](https://dev.to/fishpondtools) · fishpond@fishpondtools.com
 
 Found a page that converts badly? [Open an issue](../../issues) with the URL.
