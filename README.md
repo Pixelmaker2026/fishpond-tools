@@ -47,6 +47,20 @@ Use the URL above as a remote (streamable HTTP) server with the header `Authoriz
 
 ---
 
+## Claude Code skill: company research (free)
+
+One file that teaches Claude Code (or any agent that reads skills) to vet a company with our tools: registry status, website profile, contact channels and open jobs.
+
+```bash
+mkdir -p ~/.claude/skills/company-research && curl -sL \
+  https://raw.githubusercontent.com/Pixelmaker2026/fishpond-tools/main/skills/company-research/SKILL.md \
+  -o ~/.claude/skills/company-research/SKILL.md
+```
+
+Then ask: *"Is Acme Inc in New York a real, active company? Who should I contact?"* See [`skills/company-research/SKILL.md`](skills/company-research/SKILL.md).
+
+---
+
 ## Then just ask
 
 > "Read https://en.wikipedia.org/wiki/Retrieval-augmented_generation and summarize it."
