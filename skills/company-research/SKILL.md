@@ -9,11 +9,11 @@ Five small pay-per-result tools on Apify. Public data only; failed lookups are f
 
 | Need | Tool (Apify Actor) | Input | Price |
 |---|---|---|---|
-| Is it registered and active? | `agent-ready/business-registry-check` | `{"companies": ["Acme Inc"], "states": ["NY","CO","OR"]}` | $2 per 1,000 records, no match free |
-| What does it do? | `agent-ready/website-company-profile` | `{"websites": ["acme.com"]}` | $3 per 1,000 profiles |
-| Who to contact (role emails, phones, socials) | `agent-ready/website-contact-details` | `{"websites": ["acme.com"]}` | $1 per 1,000 sites |
-| Is it hiring? | `agent-ready/company-jobs` | `{"companies": ["greenhouse:acme"]}` or a careers URL | $1 per 1,000 jobs |
-| Read any page as clean Markdown | `agent-ready/url-to-markdown` | `{"urls": ["https://acme.com/about"]}` | $1 per 1,000 pages |
+| Is it registered and active? | `agent-ready/business-registry-check` | `{"companies": ["Acme Inc"], "states": ["NY","CO","OR"]}` | $1 per 1,000 records, no match free |
+| What does it do? | `agent-ready/website-company-profile` | `{"websites": ["acme.com"]}` | $1.50 per 1,000 profiles |
+| Who to contact (role emails, phones, socials) | `agent-ready/website-contact-details` | `{"websites": ["acme.com"]}` | $0.50 per 1,000 sites |
+| Is it hiring? | `agent-ready/company-jobs` | `{"companies": ["greenhouse:acme"]}` or a careers URL | $0.50 per 1,000 jobs |
+| Read any page as clean Markdown | `agent-ready/url-to-markdown` | `{"urls": ["https://acme.com/about"]}` | $0.50 per 1,000 pages |
 
 ## How to call them
 

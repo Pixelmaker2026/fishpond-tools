@@ -12,7 +12,7 @@ On real pages that's **about 90% fewer tokens** than raw HTML:
 | Docs page | ~12,200 tokens | ~900 tokens |
 | Blog post | ~19,900 tokens | ~2,000 tokens |
 
-**Price:** $1 per 1,000 pages (`$0.001` a page). Pages that fail are free. Runs on [Apify](https://apify.com/agent-ready/url-to-markdown); new Apify accounts get free monthly credits.
+**Price:** $0.50 per 1,000 pages (`$0.0005` a page, launch price until Jan 15, 2027). Pages that fail are free. Runs on [Apify](https://apify.com/agent-ready/url-to-markdown); new Apify accounts get free monthly credits.
 
 **Listed in the official MCP Registry** as `io.github.Pixelmaker2026/fishpond-web-reader`.
 
@@ -116,9 +116,9 @@ Same setup as above (header `Authorization: Bearer <your Apify token>`). Listed 
 
 | Tool | What you get | Price |
 |---|---|---|
-| [Website to Company Profile](https://apify.com/agent-ready/website-company-profile) | Name, description, logo, founding year, location, company phone and role emails, social links, tech stack | $3 per 1,000 profiles |
-| [Company Jobs API](https://apify.com/agent-ready/company-jobs) | Every open job: title, team, location, remote, salary when published, posting date, apply link | $1 per 1,000 jobs |
-| [Contact Details from Websites](https://apify.com/agent-ready/website-contact-details) | Company role emails with a mail-server check, phones in international format, social links, contact page and form | $1 per 1,000 sites with contacts |
+| [Website to Company Profile](https://apify.com/agent-ready/website-company-profile) | Name, description, logo, founding year, location, company phone and role emails, social links, tech stack | $1.50 per 1,000 profiles |
+| [Company Jobs API](https://apify.com/agent-ready/company-jobs) | Every open job: title, team, location, remote, salary when published, posting date, apply link | $0.50 per 1,000 jobs |
+| [Contact Details from Websites](https://apify.com/agent-ready/website-contact-details) | Company role emails with a mail-server check, phones in international format, social links, contact page and form | $0.50 per 1,000 sites with contacts |
 
 Failed sites and companies are free. Company data only; no personal data.
 
